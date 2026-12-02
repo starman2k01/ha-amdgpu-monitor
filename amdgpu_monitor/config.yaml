@@ -1,0 +1,23 @@
+name: AMD Radeon GPU Monitor
+version: "0.2.0"
+slug: amdgpu_monitor
+description: "GPU load, peak load, VRAM, temperature, power and clock for AMD Radeon graphics cards and Ryzen integrated graphics, as Home Assistant sensors (amdgpu_top + MQTT)."
+url: https://github.com/starman2k01/ha-amdgpu-monitor
+arch:
+  - amd64
+init: false
+startup: application
+boot: auto
+services:
+  - mqtt:need
+video: true
+options:
+  publish_seconds: 5
+  sample_ms: 500
+  performance_counters: false
+  debug: false
+schema:
+  publish_seconds: int(2,60)
+  sample_ms: int(200,5000)
+  performance_counters: bool
+  debug: bool

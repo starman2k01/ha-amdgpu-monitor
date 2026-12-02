@@ -1,0 +1,13 @@
+configuration:
+  publish_seconds:
+    name: Publish interval (seconds)
+    description: How often the sensors update. Each update carries the average and the peak GPU load of that interval.
+  sample_ms:
+    name: Sample interval (milliseconds)
+    description: How often amdgpu_top samples the GPU. Shorter catches shorter bursts.
+  performance_counters:
+    name: Read performance counters
+    description: Off by default. amdgpu_top warns that reading the GRBM counters can stop an APU's power saving.
+  debug:
+    name: Debug logging
+    description: Log every raw sample.
